@@ -1,0 +1,107 @@
+/**
+ * DESIGN SYSTEM - OPERATIONAL ERP
+ * Food Manufacturing Company
+ */
+
+:root {
+  /* ========== COLOR PALETTE ========== */
+  
+  /* Primary - Deep Navy Blue (Trust, Leadership) */
+  --color-primary: #0A2540;
+  --color-primary-light: #1a3a5f;
+  --color-primary-dark: #051629;
+  
+  /* Secondary - Fresh Green (Food, Operations, Growth) */
+  --color-secondary: #2FBF71;
+  --color-secondary-light: #4dd88f;
+  --color-secondary-dark: #27a862;
+  
+  /* Accent - Warm Orange (Alerts, Actions) */
+  --color-accent: #F59E0B;
+  --color-accent-light: #fbbf24;
+  --color-accent-dark: #d97706;
+  
+  /* Background */
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F1F5F9;
+  
+  /* Text */
+  --color-text-primary: #1F2933;
+  --color-text-secondary: #52606D;
+  --color-text-tertiary: #7C8894;
+  
+  /* Status Colors */
+  --color-success: #2FBF71;
+  --color-warning: #F59E0B;
+  --color-danger: #EF4444;
+  --color-info: #3B82F6;
+  
+  /* Borders */
+  --color-border: #E2E8F0;
+  --color-border-light: #F1F5F9;
+  
+  /* ========== TYPOGRAPHY ========== */
+  
+  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 1.875rem;  /* 30px */
+  --font-size-4xl: 2.25rem;   /* 36px */
+  
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  /* Line Heights */
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  
+  /* ========== SPACING ========== */
+  
+  --spacing-1: 0.25rem;   /* 4px */
+  --spacing-2: 0.5rem;    /* 8px */
+  --spacing-3: 0.75rem;   /* 12px */
+  --spacing-4: 1rem;      /* 16px */
+  --spacing-5: 1.25rem;   /* 20px */
+  --spacing-6: 1.5rem;    /* 24px */
+  --spacing-8: 2rem;      /* 32px */
+  --spacing-10: 2.5rem;   /* 40px */
+  --spacing-12: 3rem;     /* 48px */
+  
+  /* ========== BORDERS ========== */
+  
+  --border-radius-sm: 0.25rem;   /* 4px */
+  --border-radius-md: 0.375rem;  /* 6px */
+  --border-radius-lg: 0.5rem;    /* 8px */
+  --border-radius-xl: 0.75rem;   /* 12px */
+  
+  --border-width: 1px;
+  --border-width-thick: 2px;
+  
+  /* ========== SHADOWS ========== */
+  
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  
+  /* ========== LAYOUT ========== */
+  
+  --sidebar-width: 260px;
+  --topbar-height: 64px;
+  
+  /* ========== Z-INDEX ========== */
+  
+  --z-index-sidebar: 100;
+  --z-index-topbar: 200;
+  --z-index-modal: 1000;
+}
